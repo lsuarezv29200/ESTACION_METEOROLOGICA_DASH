@@ -1,6 +1,7 @@
 # Aplicación Dashboard Supabase
 
-![Portada del proyecto](public/captura.png)
+<img width="977" height="608" alt="image" src="https://github.com/user-attachments/assets/4a888d11-6ec1-4cf4-af15-9d649ba57568" />
+
 
 ## Descripción
 
